@@ -1,0 +1,4 @@
+interface:
+  display_name: "3+"
+  short_description: "按 SKU 在妙手准备 TikTok Shop 美区新商品，填完交给用户检查发布"
+  default_prompt: "使用 $3-plus 为 CampDrop 美国站准备 SKU 的新链接，填写完毕后交给我检查，由我手动发布。"

@@ -1,0 +1,26 @@
+{
+  "store_name": "CampDrop",
+  "site": "US",
+  "store_code": "99",
+  "sku_suffix_by_store": {
+    "95": "a",
+    "97": "b",
+    "99": "c"
+  },
+  "product_table_url": "",
+  "image_root": "",
+  "price_file": "",
+  "inventory_snapshot_dir": "",
+  "warehouses": [
+    {
+      "source_name": "易达云美东仓",
+      "source_id": "23126",
+      "miaoshou_name": "易达云美东仓"
+    },
+    {
+      "source_name": "盛宝隆美西仓（共仓）",
+      "source_id": "17218",
+      "miaoshou_name": "圣宝隆美西仓"
+    }
+  ]
+}
